@@ -1,0 +1,13 @@
+.env
+*.env
+env.yaml
+run_env.yaml
+deploy/*/env.yaml
+hydrapulse_agents/.env
+__pycache__/
+*.pyc
+venv/
+.venv/
+test_pothole.jpg
+test_pothole.jpeg
+models_list.json
